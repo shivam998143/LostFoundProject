@@ -1,0 +1,7 @@
+backend/oracleJdk-26/
+backend/.venv/
+backend/venv/
+frontend/node_modules/
+node_modules/
+__pycache__/
+.env
